@@ -1,0 +1,78 @@
+
+corpo {
+margem: 0;
+família da fonte: Arial, sans-serif;
+fundo: #f2f2f2;
+alinhamento do texto: centro;
+}
+
+cabeçalho {
+fundo: #0077ff;
+cor: branco;
+preenchimento: 40px;
+}
+
+.card {
+fundo: branco;
+largura: 80%;
+largura máxima: 500px;
+margem: 30px auto;
+preenchimento: 20px;
+raio da borda: 12px;
+sombra da caixa: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+botão {
+fundo: #0077ff;
+cor: branco;
+borda: nenhuma;
+preenchimento: 12px 25px;
+raio da borda: 8px;
+cursor: ponteiro;
+tamanho da fonte: 16px;
+}
+
+botão:hover {
+fundo: #0055cc;
+}
+
+Compartilhado por JONAS GABRIEL DE ALMEIDA
+JONAS GABRIEL DE ALMEIDA
+Data de criação: 10h1010h10
+meu-site/
+│
+├── index.html
+└── style.css
+
+Compartilhado por JONAS GABRIEL DE ALMEIDA
+JONAS GABRIEL DE ALMEIDA
+Data de criação: 10h0910h09
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Primeiro Site</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Meu Primeiro Site</h1>
+<p>Feito com HTML e CSS</p>
+</header>
+
+<main>
+<section class="card">
+<h2>Sobre</h2>
+<p>
+Este é um modelo simples do site hospedado no GitHub.
+</p>
+</section>
+
+<button>Saiba Mais</button>
+</main>
+
+</body>
+</html>
